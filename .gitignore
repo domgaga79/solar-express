@@ -1,0 +1,16 @@
+.env
+.env.*
+*.log
+*.zip
+*.tar.gz
+*.bak
+*.sql
+.user.ini
+php.ini
+.htaccess
+.well-known/
+cgi-bin/
+backups/
+node_modules/
+.DS_Store
+Thumbs.db
